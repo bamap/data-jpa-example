@@ -1,0 +1,16 @@
+server:
+  port: 8383
+
+spring:
+  application.name: data-jpa-exampleG
+  datasource:
+    url: jdbc:postgresql://localhost:5432/temp
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+logging:
+  structured:
+    format:
+      console: ecs
